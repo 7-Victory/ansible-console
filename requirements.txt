@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+PyYAML>=6.0
+ansible-core>=2.15
+openpyxl>=3.1
+# Windows 서버 접속 (CVE 점검의 Windows 서버 등). ansible_connection=winrm일 때 콘솔 서버에 필요
+pywinrm>=0.4
+# ansible_connection=psrp를 쓸 때만 주석을 풀어 설치
+# pypsrp>=0.8

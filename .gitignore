@@ -1,0 +1,12 @@
+test/
+data/
+*.md
+
+# 파이썬 가상환경과 실행 캐시
+.venv/
+__pycache__/
+*.pyc
+
+# 비밀 정보 (NVD API 키 파일, 환경 변수 파일)
+nvdkey
+.env
